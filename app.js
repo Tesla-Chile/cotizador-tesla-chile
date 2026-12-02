@@ -810,11 +810,16 @@ function createPdfBlob(quote) {
     ], left, 614, 9.5, "0.35 0.36 0.42");
     [
       "desde la realización de la orden, utilizando los métodos de pago que serán",
-      "informados en el correo de bienvenida enviado por el área de Entregas de Tesla.",
-      "De esta forma podremos confirmar el pago, preparar la documentación y gestionar",
-      "todos los trámites requeridos para su entrega."
+      "informados en el mensaje de bienvenida enviado por el área de Entregas de Tesla,",
+      "tanto por correo electrónico como a través de la aplicación de Tesla."
     ].forEach((lineText, index) => {
       text(lineText, left, 600 - index * 14, 9.5, "0.35 0.36 0.42");
+    });
+    [
+      "De esta forma, podremos confirmar el pago, preparar la documentación y gestionar",
+      "todos los trámites requeridos para su entrega."
+    ].forEach((lineText, index) => {
+      text(lineText, left, 544 - index * 14, 9.5, "0.35 0.36 0.42");
     });
 
     const bankRows = [
