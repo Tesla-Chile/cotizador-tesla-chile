@@ -805,14 +805,14 @@ function createPdfBlob(quote) {
   createPage("Instrucciones de pago", "", 3, ({ text, richText, line }) => {
     text("Transferencia bancaria", left, 636, 12, "0.10 0.11 0.14", "F2");
     richText([
-      "El saldo total se debe liquidar al menos ",
-      { value: "5 días hábiles antes", font: "F2" },
-      " de su entrega por medio de una"
+      "El pago total del vehículo deberá efectuarse en un plazo máximo de ",
+      { value: "3 días hábiles", font: "F2" }
     ], left, 614, 9.5, "0.35 0.36 0.42");
     [
-      "transferencia a la cuenta indicada. De esta forma podremos confirmar el pago,",
-      "preparar la documentación y gestionar todos los trámites",
-      "requeridos para su entrega."
+      "desde la realización de la orden, utilizando los métodos de pago que serán",
+      "informados en el correo de bienvenida enviado por el área de Entregas de Tesla.",
+      "De esta forma podremos confirmar el pago, preparar la documentación y gestionar",
+      "todos los trámites requeridos para su entrega."
     ].forEach((lineText, index) => {
       text(lineText, left, 600 - index * 14, 9.5, "0.35 0.36 0.42");
     });
